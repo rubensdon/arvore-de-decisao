@@ -1,0 +1,187 @@
+|--- notificacoes_ultimas_4_semanas <= 4.50
+|   |--- notificacoes_ultimas_4_semanas <= 1.50
+|   |   |--- semana_ano <= 19.50
+|   |   |   |--- notificacoes_ultimas_4_semanas <= 0.50
+|   |   |   |   |--- notificacoes_semana_menos_4 <= 1.50
+|   |   |   |   |   |--- semana_ano <= 13.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- semana_ano >  13.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- notificacoes_semana_menos_4 >  1.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- notificacoes_ultimas_4_semanas >  0.50
+|   |   |   |   |--- notificacoes_semana_menos_4 <= 1.50
+|   |   |   |   |   |--- semana_ano <= 16.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- semana_ano >  16.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- notificacoes_semana_menos_4 >  1.50
+|   |   |   |   |   |--- semana_ano <= 11.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- semana_ano >  11.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |--- semana_ano >  19.50
+|   |   |   |--- notificacoes_ultimas_4_semanas <= 0.50
+|   |   |   |   |--- semana_ano <= 45.50
+|   |   |   |   |   |--- notificacoes_semana_menos_4 <= 1.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- notificacoes_semana_menos_4 >  1.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- semana_ano >  45.50
+|   |   |   |   |   |--- notificacoes_semana_menos_4 <= 0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- notificacoes_semana_menos_4 >  0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |--- notificacoes_ultimas_4_semanas >  0.50
+|   |   |   |   |--- semana_ano <= 45.50
+|   |   |   |   |   |--- notificacoes_semana_menos_4 <= 0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- notificacoes_semana_menos_4 >  0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- semana_ano >  45.50
+|   |   |   |   |   |--- notificacoes_semana_menos_4 <= 0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- notificacoes_semana_menos_4 >  0.50
+|   |   |   |   |   |   |--- class: 0
+|   |--- notificacoes_ultimas_4_semanas >  1.50
+|   |   |--- semana_ano <= 12.50
+|   |   |   |--- notificacoes_ultimas_4_semanas <= 2.50
+|   |   |   |   |--- notificacoes_semana_menos_4 <= 0.50
+|   |   |   |   |   |--- semana_ano <= 4.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- semana_ano >  4.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- notificacoes_semana_menos_4 >  0.50
+|   |   |   |   |   |--- notificacoes_semana_menos_1 <= 0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- notificacoes_semana_menos_1 >  0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- notificacoes_ultimas_4_semanas >  2.50
+|   |   |   |   |--- notificacoes_semana_atual <= 0.50
+|   |   |   |   |   |--- notificacoes_semana_menos_3 <= 0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- notificacoes_semana_menos_3 >  0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- notificacoes_semana_atual >  0.50
+|   |   |   |   |   |--- notificacoes_semana_menos_1 <= 0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- notificacoes_semana_menos_1 >  0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |--- semana_ano >  12.50
+|   |   |   |--- semana_ano <= 41.50
+|   |   |   |   |--- semana_ano <= 20.50
+|   |   |   |   |   |--- notificacoes_semana_menos_4 <= 1.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- notificacoes_semana_menos_4 >  1.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- semana_ano >  20.50
+|   |   |   |   |   |--- notificacoes_semana_menos_4 <= 1.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- notificacoes_semana_menos_4 >  1.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |--- semana_ano >  41.50
+|   |   |   |   |--- notificacoes_semana_menos_1 <= 0.50
+|   |   |   |   |   |--- notificacoes_ultimas_4_semanas <= 2.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- notificacoes_ultimas_4_semanas >  2.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- notificacoes_semana_menos_1 >  0.50
+|   |   |   |   |   |--- semana_ano <= 49.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- semana_ano >  49.50
+|   |   |   |   |   |   |--- class: 0
+|--- notificacoes_ultimas_4_semanas >  4.50
+|   |--- notificacoes_semana_menos_1 <= 3.50
+|   |   |--- semana_ano <= 18.50
+|   |   |   |--- notificacoes_semana_menos_2 <= 3.50
+|   |   |   |   |--- semana_ano <= 4.50
+|   |   |   |   |   |--- notificacoes_semana_menos_4 <= 2.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- notificacoes_semana_menos_4 >  2.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- semana_ano >  4.50
+|   |   |   |   |   |--- notificacoes_semana_menos_1 <= 2.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- notificacoes_semana_menos_1 >  2.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- notificacoes_semana_menos_2 >  3.50
+|   |   |   |   |--- notificacoes_semana_atual <= 4.50
+|   |   |   |   |   |--- notificacoes_ultimas_4_semanas <= 18.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- notificacoes_ultimas_4_semanas >  18.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- notificacoes_semana_atual >  4.50
+|   |   |   |   |   |--- notificacoes_semana_menos_2 <= 7.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- notificacoes_semana_menos_2 >  7.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |--- semana_ano >  18.50
+|   |   |   |--- notificacoes_ultimas_4_semanas <= 10.50
+|   |   |   |   |--- semana_ano <= 42.50
+|   |   |   |   |   |--- notificacoes_semana_atual <= 1.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- notificacoes_semana_atual >  1.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- semana_ano >  42.50
+|   |   |   |   |   |--- notificacoes_semana_atual <= 1.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- notificacoes_semana_atual >  1.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |--- notificacoes_ultimas_4_semanas >  10.50
+|   |   |   |   |--- notificacoes_semana_atual <= 1.50
+|   |   |   |   |   |--- semana_ano <= 35.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- semana_ano >  35.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- notificacoes_semana_atual >  1.50
+|   |   |   |   |   |--- semana_ano <= 35.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- semana_ano >  35.50
+|   |   |   |   |   |   |--- class: 1
+|   |--- notificacoes_semana_menos_1 >  3.50
+|   |   |--- semana_ano <= 16.50
+|   |   |   |--- notificacoes_semana_atual <= 23.50
+|   |   |   |   |--- notificacoes_semana_menos_2 <= 3.50
+|   |   |   |   |   |--- notificacoes_semana_atual <= 10.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- notificacoes_semana_atual >  10.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- notificacoes_semana_menos_2 >  3.50
+|   |   |   |   |   |--- notificacoes_semana_atual <= 11.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- notificacoes_semana_atual >  11.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- notificacoes_semana_atual >  23.50
+|   |   |   |   |--- notificacoes_semana_menos_4 <= 357.50
+|   |   |   |   |   |--- semana_ano <= 5.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- semana_ano >  5.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- notificacoes_semana_menos_4 >  357.50
+|   |   |   |   |   |--- notificacoes_semana_atual <= 589.00
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- notificacoes_semana_atual >  589.00
+|   |   |   |   |   |   |--- class: 0
+|   |   |--- semana_ano >  16.50
+|   |   |   |--- notificacoes_semana_atual <= 56.50
+|   |   |   |   |--- semana_ano <= 40.50
+|   |   |   |   |   |--- notificacoes_semana_menos_1 <= 6.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- notificacoes_semana_menos_1 >  6.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- semana_ano >  40.50
+|   |   |   |   |   |--- notificacoes_semana_menos_1 <= 7.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- notificacoes_semana_menos_1 >  7.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- notificacoes_semana_atual >  56.50
+|   |   |   |   |--- semana_ano <= 40.50
+|   |   |   |   |   |--- notificacoes_semana_atual <= 127.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- notificacoes_semana_atual >  127.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- semana_ano >  40.50
+|   |   |   |   |   |--- notificacoes_semana_menos_4 <= 79.00
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- notificacoes_semana_menos_4 >  79.00
+|   |   |   |   |   |   |--- class: 1
